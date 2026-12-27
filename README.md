@@ -25,11 +25,15 @@ Estou em constante aprendizado e desenvolvendo minhas habilidades em Excel, Powe
 
 🐍 Python – Programação e análise de dados.
 
+
+
 🎯 Objetivo profissional
 
 Meu objetivo é construir uma carreira sólida em Análise de Dados, aplicando raciocínio analítico, pensamento crítico e minha experiência profissional para transformar informações em soluções e resultados.
 
 Acredito que a combinação entre conhecimento de negócio e tecnologia pode gerar grandes oportunidades.
+
+
 
 🧠 Um pouco sobre mim
 
@@ -44,6 +48,8 @@ Além da tecnologia, gosto de:
 🚀 Aprender coisas novas e encarar desafios.
 
 📌 Minha jornada
+
+
 
 Estou construindo minha trajetória na área de dados, compartilhando aqui meus estudos, projetos práticos e minha evolução com as ferramentas.
 
