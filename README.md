@@ -9,7 +9,11 @@ Atualmente, estou em transição de carreira para a área de Análise de Dados, 
 
 Estou em constante aprendizado e desenvolvendo minhas habilidades nas principais ferramentas utilizadas no mercado de dados.
 
+
+
 📚 Tecnologias e ferramentas em desenvolvimento
+<img width="960" height="536" alt="professor_oak_lab_v3" src="https://github.com/user-attachments/assets/038ea6d7-02e4-4cdf-9cc7-faaf4fa71677" />
+
 
 📊 Excel – Organização, tratamento e análise de dados.
 
