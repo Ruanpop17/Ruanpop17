@@ -6,8 +6,10 @@
 Tenho 32 anos e mais de 10 anos de experiência na área de Vendas, desenvolvendo habilidades em comunicação, negociação, relacionamento com clientes, análise de resultados e resolução de problemas.
 
 Atualmente, estou em transição de carreira para a área de Análise de Dados, buscando unir minha experiência comercial ao poder dos dados para gerar insights, identificar oportunidades e auxiliar na tomada de decisões estratégicas.
+Sou estudante de Ensino Superior em Marketing Digital, formação que amplia minha visão sobre estratégias de mercado, comportamento do consumidor, comunicação e análise de resultados.
 
-Estou em constante aprendizado e desenvolvendo minhas habilidades nas principais ferramentas utilizadas no mercado de dados.
+Estou em constante aprendizado e desenvolvendo minhas habilidades em Excel, Power BI, SQL e Python, buscando integrar conhecimentos de vendas, marketing e tecnologia para transformar dados em informações relevantes e soluções estratégicas.
+
 
 
 
